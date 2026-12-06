@@ -1,28 +1,37 @@
-# Project — RNN & LSTM
+# Project — Sequence Modeling with RNN/LSTM
 
 ## Objective
-Time-Series Forecasting or Sentiment Sequence Classifier: compare baseline and LSTM and explain sequence limitations.
+Compare a simple baseline with an LSTM on one selected sequential task.
 
-## Workflow
-1. Define problem and success criteria.
-2. Record dataset/source, license and permitted use.
-3. Inspect data and define evaluation protocol.
-4. Build a baseline.
-5. Implement method and record parameters.
-6. Evaluate and inspect errors.
-7. Explain limitations.
+## Choose one track
 
-## Deliverables
-- Reproducible notebook
-- README with setup, method, results and limitations
-- Result table or visualization
+### Track A — Time-series forecasting
+- Define the target, forecast horizon, frequency and input window.
+- Split chronologically into train, validation and test.
+- Fit scalers on training data only.
+- Establish a persistence/last-value baseline.
+- Train an LSTM and compare MAE and RMSE.
+- Plot predictions against actual values and inspect large errors.
 
-## Rubric
+### Track B — Sentiment sequence classification
+- Document dataset source, license, label definitions and class balance.
+- Split by example/source before fitting vocabulary or preprocessing.
+- Establish a majority-class baseline.
+- Define tokenization, vocabulary, padding and truncation.
+- Train an LSTM and report accuracy, macro-F1, per-class precision/recall and confusion matrix.
+- Inspect false positives and false negatives.
+
+## Required deliverables
+Notebook, dataset/provenance note, baseline, LSTM implementation, evaluation table, plots, error analysis and limitations.
+
+## Rubric (100)
 | Criterion | Points |
 |---|---:|
-| Problem/data provenance | 15 |
-| Implementation | 25 |
-| Evaluation | 20 |
-| Error analysis | 15 |
-| Interpretation | 15 |
+| Problem framing and dataset provenance | 15 |
+| Leakage-safe preprocessing and split | 20 |
+| Baseline and LSTM implementation | 25 |
+| Correct evaluation and error analysis | 20 |
+| Interpretation and limitations | 10 |
 | Reproducibility | 10 |
+
+Do not shuffle time-series examples across chronological train/test boundaries. Do not fit preprocessing transformations on validation or test data.
