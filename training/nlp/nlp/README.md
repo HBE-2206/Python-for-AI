@@ -1,30 +1,35 @@
-# Natural Language Processing
+# Natural Language Processing (NLP)
 
-**Author:** Hazem Elshafey | HBE_2206
+**Author:** Hazem Elshafey | HBE_2206  
+**Goal:** Build a progression from text preprocessing and sparse features to sequence models and transformer representations.  
+**Status:** TF-IDF sentiment study notebook added; clean-runtime verification pending.
 
-## Goal
-Sentiment Analysis: compare TF-IDF + Logistic Regression with a pretrained text model; document class balance and error cases.
+## Learning outcomes
+- Explain tokenization, normalization, vocabulary and token IDs.
+- Compare Bag of Words, n-grams and TF-IDF.
+- Build reproducible text-classification baselines.
+- Understand embeddings and contextual representations.
+- Evaluate classification with class-wise metrics and error analysis.
+- Avoid leakage from vocabulary fitting, duplicates and source overlap.
 
-## Study topics
-1. Text normalization, tokenization and sentence splitting
-2. Vocabulary, token IDs, padding, truncation and unknown tokens
-3. Bag of Words, n-grams and TF-IDF
-4. Naive Bayes, Logistic Regression and linear SVM baselines
-5. Embeddings, semantic similarity and contextual representations
-6. Classification, named entity recognition and evaluation/leakage
+## Study sequence
+1. Text cleaning and normalization (without destroying useful meaning).
+2. Tokenization, vocabulary, unknown tokens, padding and truncation.
+3. Bag of Words, n-grams and TF-IDF.
+4. Naive Bayes, Logistic Regression and linear SVM.
+5. Static embeddings and semantic similarity.
+6. Contextual embeddings and transformer-based NLP.
+7. Classification, NER and task-specific evaluation.
 
-## Workflow
-1. Study concepts and explain them in your own words.
-2. Run the notebook top-to-bottom.
-3. Change parameters and record results.
-4. Complete exercises and project.
-5. Document metrics, errors and limitations.
+## Practical lab
+[TF-IDF sentiment notebook](notebooks/nlp_starter_lab.ipynb) demonstrates train/test splitting, vectorization inside a pipeline, Logistic Regression, a dummy baseline and error review. Its small teaching corpus is for workflow demonstration only, not benchmark claims.
 
-## Completion
-- [ ] Explain concepts
-- [ ] Complete exercises
-- [ ] Run notebook in fresh runtime
-- [ ] Complete project README
-- [ ] Document limitations
+## Project
+[Sentiment analysis project brief](project/README.md): compare a classical TF-IDF baseline with a pretrained transformer using a properly licensed dataset and a leakage-aware split.
 
-**Status:** Starter content; clean-runtime execution not yet verified.
+## Completion checklist
+- [ ] Explain preprocessing and vectorization choices.
+- [ ] Run notebook in a fresh environment.
+- [ ] Complete exercises.
+- [ ] Build a project on a larger documented dataset.
+- [ ] Report macro-F1, per-class metrics and failure cases.
