@@ -1,28 +1,39 @@
-# Project — Deep Learning Foundations
+# Project — Fashion-MNIST MLP Classifier
 
 ## Objective
-Fashion-MNIST classifier: train a PyTorch MLP, compare with a baseline and document curves and errors.
+Train a PyTorch multilayer perceptron to classify the 10 Fashion-MNIST clothing categories. Compare it with a simple baseline and analyze generalization and errors.
+
+## Dataset and provenance
+Fashion-MNIST is a public benchmark dataset distributed through torchvision. Record the official dataset reference, license/terms, download date and torchvision version in your report. Do not commit dataset files or model weights to this repository.
 
 ## Workflow
-1. Define problem and success criteria.
-2. Record dataset/source, license and permitted use.
-3. Inspect data and define evaluation protocol.
-4. Build a baseline.
-5. Implement method and record parameters.
-6. Evaluate and inspect errors.
-7. Explain limitations.
+1. Inspect class names, image dimensions and class counts.
+2. Create train/validation partitions from the training split; preserve the official test split for final evaluation.
+3. Normalize using training-set statistics only.
+4. Establish a majority-class baseline.
+5. Flatten images and train an MLP with a documented architecture.
+6. Select hyperparameters using validation data only.
+7. Evaluate once on the held-out test set.
+8. Inspect confusion matrix and representative incorrect predictions.
+
+## Required reporting
+- Test accuracy and macro-F1.
+- Per-class precision and recall.
+- Training/validation loss curves.
+- Confusion matrix and at least 12 misclassified examples.
+- Architecture, optimizer, learning rate, batch size, epochs, seed, package versions and hardware.
 
 ## Deliverables
-- Reproducible notebook
-- README with setup, method, results and limitations
-- Result table or visualization
+Notebook, concise report, plots, error analysis and reproducible setup steps.
 
-## Rubric
+## Rubric (100)
 | Criterion | Points |
 |---|---:|
-| Problem/data provenance | 15 |
-| Implementation | 25 |
-| Evaluation | 20 |
+| Dataset inspection and split integrity | 15 |
+| Baseline and model implementation | 25 |
+| Correct metrics and held-out evaluation | 20 |
 | Error analysis | 15 |
-| Interpretation | 15 |
-| Reproducibility | 10 |
+| Interpretation and limitations | 15 |
+| Reproducibility and communication | 10 |
+
+**Avoid:** tuning on test data, reporting training accuracy as final performance, or claiming benchmark results without a recorded run.
