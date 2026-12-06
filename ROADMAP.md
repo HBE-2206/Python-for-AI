@@ -1,76 +1,113 @@
-# HBE_2206 — AI Engineering Learning Roadmap
+# HBE_2206 — AI Learning Journey Roadmap
 
-**Owner:** Hazem Elshafey  
-**Repository:** [Python-for-AI](https://github.com/HBE-2206/Python-for-AI)
+**Author:** Hazem Elshafey  
+**Repository:** [Python-for-AI](https://github.com/HBE-2206/Python-for-AI)  
+**Principle:** Learn → Understand → Implement → Practice → Build → Document.
 
-This is the agreed learning sequence. It is a curriculum map, not a claim that every topic has been mastered or every notebook has been executed.
+This roadmap is the master index for the learning journey. A topic being listed or a starter file being present does not mean it has been mastered. See the status policy below.
 
-## Stage 1 — Python & Data Foundations
+## Part 01 — Core Python
+- Syntax, variables, data types, operators, strings.
+- Lists, tuples, sets, dictionaries.
+- Conditions, loops, functions.
+- [Study materials](part-1/README.md)
 
-1. [Core Python — Part 1](part-1/README.md)
-2. [Professional Python — Part 2](part-2/README.md)
-3. [NumPy](libraries/numpy/NumPy_for_AI_Study_Notes.ipynb)
-4. [Pandas](../libraries/pandas/Pandas_for_AI_Study_Notes.ipynb)
-5. [Data Visualization](training/python-for-ai/visualization/README.md)
+## Part 02 — Professional Python
+- Functions, scope, comprehensions, exceptions.
+- Files, JSON, modules, packages, OOP.
+- Virtual environments, testing, debugging, clean code.
+- [Study materials](part-2/README.md)
 
-## Stage 2 — Mathematics & Machine Learning
+## Part 03 — Python Libraries & Data Visualization
+- NumPy: arrays, indexing, vectorization, broadcasting.
+- Pandas: Series, DataFrames, cleaning, grouping, merging.
+- Matplotlib and Seaborn: chart selection, visual analysis, storytelling.
+- Data analysis mini-projects.
+- [Libraries hub](libraries/README.md)
+- [Data visualization track](training/python-for-ai/visualization/README.md)
 
-1. [Math & Statistics for ML](training/ml/math-statistics/README.md)
-2. [ML Fundamentals & Workflow](training/ml/ML-00-fundamentals/README.md)
-3. [Regression](training/ml/regression/README.md)
-4. [Classification](training/ml/classification/README.md)
-5. [Decision Trees & Ensembles](training/ml/decision-trees-ensembles/README.md)
-6. [Clustering](training/ml/clustering/README.md)
-7. [ML Algorithms overview](training/ml/ML-01-algorithms/README.md)
+## Part 04 — Mathematics & Statistics for Machine Learning
+- Linear algebra, vectors, matrices, dot product.
+- Descriptive statistics, variance, standard deviation, IQR, correlation.
+- Probability, conditional probability, Bayes' theorem, distributions.
+- Feature scaling, standardization, data leakage.
+- [Math & Statistics guide](training/ml/math-statistics/README.md)
 
-## Stage 3 — Deep Learning
+## Part 05 — Machine Learning
+### Foundations
+- ML problem framing, learning paradigms, features and targets.
+- Train/validation/test split, baselines, metrics, cross-validation.
+- Overfitting, underfitting, bias-variance, pipelines, leakage.
+- [Part 05 study hub](training/ml/ML-05-fundamentals/README.md)
 
-1. [Deep Learning Foundations](training/deep-learning/deep-learning/README.md)
-2. [Convolutional Neural Networks](training/deep-learning/cnn/README.md)
+### Core algorithms
+- Regression: Linear, Polynomial, Regularization, tree-based regression.
+- Classification: Logistic Regression, KNN, Naive Bayes, SVM.
+- Decision Trees, Random Forest, ensemble methods, boosting.
+- Clustering: K-Means, hierarchical clustering, DBSCAN.
+- Dimensionality reduction and model interpretation.
+- [Machine Learning track](training/ml/README.md)
 
-## Stage 4 — Computer Vision
+## Part 06 — Deep Learning
+- Perceptrons, neural networks, activations, loss functions.
+- Tensors, autograd, forward/backpropagation.
+- Optimizers, training loops, regularization, normalization.
+- PyTorch implementation and experiments.
+- [Deep Learning](training/deep-learning/deep-learning/README.md)
 
-1. [Computer Vision](training/computer-vision/computer-vision/README.md)
-2. Practice path: image classification → object detection → segmentation → video understanding → edge deployment.
+## Part 07 — Computer Vision
+- Images, color spaces, filtering, transformations, augmentation.
+- CNN-based image classification.
+- Object detection, localization, segmentation.
+- Evaluation, error analysis, inference and edge deployment.
+- [Computer Vision](training/computer-vision/computer-vision/README.md)
+- [CNN foundations](training/deep-learning/cnn/README.md)
 
-## Stage 5 — Sequence Learning & Language
+## Part 08 — Sequence Learning & NLP
+- Text preprocessing, tokenization, vectorization.
+- Language modeling basics, embeddings.
+- RNN, LSTM, sequence classification.
+- NLP evaluation and practical text projects.
+- [NLP](training/nlp/nlp/README.md)
+- [RNN & LSTM](training/deep-learning/rnn-lstm/README.md)
 
-1. [RNN & LSTM](training/deep-learning/rnn-lstm/README.md)
-2. [Natural Language Processing](training/nlp/nlp/README.md)
+## Part 09 — Transformers & Large Language Models
+- Tokenization, tokens, embeddings, positional information.
+- Attention, self-attention, queries, keys, values, multi-head attention.
+- Transformer blocks, residual connections, layer normalization.
+- Encoder-only, decoder-only, encoder-decoder architectures.
+- Pretraining, instruction tuning, prompting, structured outputs.
+- Embeddings, vector search, chunking, retrieval-augmented generation.
+- Tool calling, agents, evaluation, safety, privacy, latency, cost, deployment.
+- [Transformers & LLMs](training/llm/transformers-llms/README.md)
 
-## Stage 6 — Transformers & LLM Engineering
-
-1. [Transformers & LLMs](training/llm/transformers-llms/README.md)
-2. Embeddings and semantic search.
-3. Retrieval-Augmented Generation (RAG), chunking and source-grounded answers.
-4. Tool calling and agent workflows.
-5. Evaluation, safety, privacy, latency, cost and deployment.
-
-## Study loop for every module
-
-- Read the guide.
-- Run the notebook from top to bottom in a fresh runtime.
-- Complete the exercises.
-- Build the project.
-- Document the result, setup, data provenance, metrics and limitations.
-- Add a short reflection on what to improve next.
-
-## Readiness gates
-
-| Gate | Evidence required |
+## Portfolio project milestones
+| Part | Suggested portfolio evidence |
 |---|---|
-| Foundations | Comfortable Python, NumPy, Pandas and plotting |
-| ML | Can build baselines, avoid leakage, choose metrics and explain errors |
-| Deep Learning | Can train and debug a PyTorch model |
-| Computer Vision | Can prepare images, evaluate detection/classification and analyze failures |
-| NLP/LLMs | Can prepare text, explain transformer basics and evaluate model outputs |
-| AI Engineering | Can build a reproducible, tested, documented application with responsible data handling |
+| 01 | Python command-line utility |
+| 02 | Tested modular Python application |
+| 03 | Exploratory data analysis and visual report |
+| 04 | Statistical analysis and inference notebook |
+| 05 | End-to-end ML project with baseline, validation, metrics, error analysis |
+| 06 | Reproducible PyTorch training experiment |
+| 07 | Image classification or object-detection evaluation project |
+| 08 | Text classification or sequence prediction project |
+| 09 | Grounded-document RAG application with retrieval and answer evaluation |
+
+## Standard module deliverables
+Each substantial module should contain:
+1. README study guide and learning objectives.
+2. Detailed Jupyter notebook with explanations, code, outputs, and visualizations.
+3. Exercises separated from reference solutions.
+4. A practical project brief, dataset provenance, and evaluation rubric.
+5. Reproducibility instructions and dependency notes.
+6. A completion checklist and limitations.
 
 ## Status policy
+- **Planned:** listed in the roadmap, materials not yet added.
+- **Added:** files are present.
+- **Notebook starter:** notebook has been authored but not clean-runtime verified.
+- **Run-verified:** every notebook cell has been executed successfully in a clean runtime.
+- **Project complete:** deliverables and rubric have been reviewed.
 
-- **Added:** files exist in the repository.
-- **Notebook starter:** introductory code is included.
-- **Run-verified:** only use this label after executing all cells in a clean runtime.
-- **Project complete:** only use this label after the deliverables and evaluation checklist are met.
-
-At the time of this roadmap update, the newly added topic notebooks are starter labs. Their execution and expected outputs still need clean-runtime verification.
+Never describe a planned or starter module as mastered or fully verified.
