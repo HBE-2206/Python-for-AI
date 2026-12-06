@@ -20,6 +20,10 @@ This repository is a structured learning resource by **Hazem Elshafey**. It brin
 
 > **Learning principle:** every topic should connect explanation, working code, expected output, practice, and an application.
 
+## Complete AI Learning Journey
+
+Follow the [master curriculum from Part 01 through Part 09, ending with Transformers and LLM Engineering](LEARNING_JOURNEY.md). The roadmap separates completed foundations from topics that are still being studied; file presence is not proof of mastery.
+
 ## Learning roadmap
 
 | Stage | Focus | Status / next step |
@@ -29,9 +33,10 @@ This repository is a structured learning resource by **Hazem Elshafey**. It brin
 | **Part 3A — NumPy** | Arrays, shapes, indexing, vectorized operations, statistics, random values | Library notebook available |
 | **Part 3B — Pandas** | Series/DataFrames, loading data, filtering, cleaning, missing values, grouping, merging | Library notebook available |
 | **Part 3C — Matplotlib** | Choosing charts, labels, legends, subplots, saving figures, plotting tabular data | **Current library topic** |
-| **Part 4 — Machine Learning** | Math & Statistics, ML Fundamentals, Regression, Classification, Decision Trees, Clustering | Detailed guides, exercises, projects and starter notebooks added |
-| **Part 5 — Deep Learning** | Neural networks, optimization, CNNs, RNN/LSTM | Starter modules added |
-| **Part 6 — Specialized AI** | Computer Vision, NLP, Transformers, LLMs and RAG | Starter modules added |
+| **Part 4 — Mathematics & Statistics** | Linear algebra, statistics, probability, distributions, scaling, leakage | Study guide and Student Performance analysis |
+| **Part 5 — Machine Learning** | Fundamentals, workflow, regression, classification, trees, ensembles, clustering | Part 05 fundamentals materials added; algorithm modules available |
+| **Part 6 — Deep Learning** | Neural networks, optimization, CNNs | Starter modules available |
+| **Parts 7–9 — Specialized AI** | Computer Vision, NLP, Transformers, LLMs, RAG and agents | Starter modules available; see master roadmap |
 
 The library order is intentional: **NumPy → Pandas → Matplotlib**. Together, they prepare you to manipulate, inspect, and communicate data before moving into Machine Learning.
 
@@ -115,6 +120,9 @@ Python-for-AI/
 ```
 
 ## Start learning
+
+- [Complete AI Learning Journey — Part 01 to Part 09](LEARNING_JOURNEY.md)
+- [Part 05 — Machine Learning Fundamentals](training/ml/ML-05-fundamentals/README.md)
 
 ### Python foundations
 - [Part 1 folder and guide](part-1/README.md)
