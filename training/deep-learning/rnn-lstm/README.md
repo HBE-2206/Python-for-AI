@@ -1,30 +1,35 @@
-# RNN & LSTM
+# RNN & LSTM — Sequence Modeling
 
-**Author:** Hazem Elshafey | HBE_2206
+**Author:** Hazem Elshafey | HBE_2206  
+**Goal:** Understand recurrent state and gated sequence models for time-series or text tasks.  
+**Status:** Notebook expanded and malformed starter syntax corrected; clean-runtime verification pending.
 
-## Goal
-Time-Series Forecasting or Sentiment Sequence Classifier: compare baseline and LSTM and explain sequence limitations.
+## Learning outcomes
+- Represent sequences with batch, time and feature dimensions.
+- Explain hidden state and sequence-to-one/sequence-to-sequence tasks.
+- Describe vanishing and exploding gradients in recurrent networks.
+- Explain LSTM input, forget and output gates and the cell state.
+- Compare vanilla RNN, LSTM and GRU at a conceptual level.
+- Handle padding, variable-length batches and chronological evaluation.
 
-## Study topics
-1. Sequential data, temporal dependencies and hidden state
-2. Vanilla RNN and sequence-to-one/sequence-to-sequence tasks
-3. Vanishing/exploding gradients and recurrent limitations
-4. LSTM forget, input and output gates; cell state
-5. GRU overview and comparison with LSTM
-6. Padding, batching, masking and sequence evaluation
+## Study sequence
+1. Sequential data and temporal dependencies.
+2. Vanilla RNN and hidden state.
+3. Gradient flow and long-range dependency limitations.
+4. LSTM cell and gates.
+5. GRU overview.
+6. Batching, padding, masking and packed sequences.
+7. Forecasting/classification metrics and leakage prevention.
 
-## Workflow
-1. Study concepts and explain them in your own words.
-2. Run the notebook top-to-bottom.
-3. Change parameters and record results.
-4. Complete exercises and project.
-5. Document metrics, errors and limitations.
+## Practical notebook
+[RNN & LSTM lab](notebooks/rnn_lstm_starter_lab.ipynb) demonstrates tensor shapes, a sequence classifier and a synthetic optimization step. It is a mechanics demonstration, not a benchmark result.
+
+## Project
+Choose one: (A) time-series forecasting with a chronological split and persistence baseline, or (B) sentiment sequence classification with a documented text dataset and majority-class baseline. See [project brief](project/README.md).
 
 ## Completion
-- [ ] Explain concepts
-- [ ] Complete exercises
-- [ ] Run notebook in fresh runtime
-- [ ] Complete project README
-- [ ] Document limitations
-
-**Status:** Starter content; clean-runtime execution not yet verified.
+- [ ] Explain LSTM gates and tensor shapes.
+- [ ] Run notebook top-to-bottom.
+- [ ] Complete exercises.
+- [ ] Complete one project track.
+- [ ] Document leakage controls and limitations.
