@@ -9,6 +9,9 @@ Teach learners to formulate ML problems, prepare data, train and evaluate models
 
 ## Modules
 
+0. **Part 05 — ML Fundamentals**  
+   [Study guide](ML-05-fundamentals/README.md) · [Exercises](ML-05-fundamentals/exercises/README.md) · [Project](ML-05-fundamentals/project/README.md) · [Open in Colab](https://colab.research.google.com/github/HBE-2206/Python-for-AI/blob/main/training/ml/ML-05-fundamentals/notebooks/ML_05_Fundamentals_Study_Lab.ipynb)
+
 1. **ML-00 — Machine Learning Fundamentals & Workflow**  
    [Open guide](ML-00-fundamentals/README.md) · [Open in Colab](https://colab.research.google.com/github/HBE-2206/Python-for-AI/blob/main/training/ml/ML-00-fundamentals/notebooks/ML_00_Fundamentals_and_Workflow.ipynb)
 2. **ML-01 — Machine Learning Algorithms & Practical Foundations**  
